@@ -1,3 +1,14 @@
-# Rules for crawlers. Add a Sitemap line when the site has a public domain.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
 User-agent: *
 Allow: /
